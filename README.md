@@ -35,7 +35,9 @@ scripts/generate-sitemap.sh
 scripts/generate-api-docs.sh ../suave
 ```
 
-It builds Suave from the given checkout, runs fsdocs into `content/reference`, adds canonical links, and regenerates the sitemap.
+It builds Suave from the given checkout, runs fsdocs into `content/reference`, adds canonical links, and regenerates the sitemap. `.suave-version` records the release the committed reference was made from.
+
+This is automated: the [API reference workflow](.github/workflows/api-reference.yml) checks Suave's latest release every 6 hours (or when run by hand from the Actions tab, optionally with a tag). When it is newer than `.suave-version`, the workflow regenerates the reference and opens a pull request; merging it deploys the site. On pull requests that change the generator, it checks that the committed reference is what the generator makes.
 
 ## License
 

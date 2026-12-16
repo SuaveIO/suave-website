@@ -1,0 +1,1965 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tcp (suave) — Suave F# API reference</title>
+  <meta name="description" content="Suave F# web server API reference: Tcp (suave), with its members, signatures and documentation.">
+  <!-- generate-api-docs.sh adds the canonical link and og:url for each page. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Suave">
+  <meta property="og:title" content="Tcp (suave) — Suave F# API reference">
+  <meta property="og:image" content="https://suave.io/images/head_600_trans.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="shortcut icon" href="/images/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="/images/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,650;8..60,700&display=swap" rel="stylesheet">
+  <!-- Site chrome only — do NOT load fsdocs-default.css here; it restyles body/header/main
+       for the stock fsdocs layout and breaks this hybrid template. -->
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="text/javascript" src="/reference/content/fsdocs-tips.js"></script>
+  
+  <link rel="canonical" href="https://suave.io/reference/suave-tcp.html">
+  <meta property="og:url" content="https://suave.io/reference/suave-tcp.html">
+</head>
+<body class="api-docs" data-no-toc="true">
+  <header>
+    <div class="container">
+      <nav>
+        <a class="logo" href="/">
+          <img src="/images/head_600_trans.png" alt="" width="36" height="36">
+          Suave
+        </a>
+        <button id="hamburger" class="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul id="nav-links" class="nav-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/docs/">Docs</a></li>
+          <li><a href="/docs/recipes/">Recipes</a></li>
+          <li><a href="/reference/">API</a></li>
+          <li><a href="/docs/faq.html">FAQ</a></li>
+          <li><a href="https://github.com/SuaveIO/suave" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.nuget.org/packages/Suave/" target="_blank" rel="noopener">NuGet</a></li>
+          <li><button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">☾</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="docs-layout">
+      <aside class="docs-sidebar" aria-label="API navigation">
+        <h2>Site</h2>
+        <ul>
+          <li><a href="/docs/">Documentation</a></li>
+          <li><a href="/docs/recipes/">Recipes</a></li>
+          <li><a href="/docs/faq.html">FAQ</a></li>
+          <li><a href="/docs/api.html">Module map</a></li>
+          <li><a href="/reference/">API home</a></li>
+        </ul>
+        <h2>Namespaces</h2>
+        <ul class="fsdocs-namespace-nav">
+          <li class="nav-header">
+  API Reference
+</li>             
+<li class="nav-item">
+  <a class="nav-link" href="/reference/index.html">
+    All Namespaces
+  </a>
+</li>
+        </ul>
+      </aside>
+      <div class="docs-content fsdocs-content" id="content" data-no-toc="true">
+        <div>
+  <h2>
+    Tcp Module
+  </h2>
+  <dl class="fsdocs-metadata">
+    <dt>
+      Namespace: 
+      <a href="/reference/suave.html">
+        Suave
+      </a>
+    </dt>
+    <dt>
+      Assembly: Suave.dll
+    </dt>
+  </dl>
+  <div class="fsdocs-xmldoc">
+    <div>
+      <p class="fsdocs-summary">
+        
+      </p>
+    </div>
+  </div>
+  <div>
+    <h3>
+      Types
+    </h3>
+    <table class="table outer-list fsdocs-entity-list">
+      <thead>
+        <tr>
+          <td>
+            Type
+          </td>
+          <td>
+            Description
+          </td>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="fsdocs-entity-name">
+            <p>
+              <a name="StartedData">
+                <a href="/reference/suave-tcp-starteddata.html">
+                  StartedData
+                </a>
+              </a>
+            </p>
+          </td>
+          <td class="fsdocs-entity-xmldoc">
+            <div>
+              <div class="fsdocs-source-link" title="Copy signature (Markdown)" onclick="Clipboard_CopyTo('`cref:T:Suave.Tcp.StartedData`')">
+                <iconify-icon icon="bi:filetype-md" height="24" width="24"></iconify-icon>
+              </div>
+              <div class="fsdocs-source-link" title="Copy signature (XML)" onclick="Clipboard_CopyTo('<see cref=\'T:Suave.Tcp.StartedData\'/>')">
+                <iconify-icon icon="bi:filetype-xml" height="24" width="24"></iconify-icon>
+              </div>
+              <a href="https://github.com/SuaveIO/suave/tree/v4.5.0/src/Suave/Tcp.fs#L22-22" class="fsdocs-source-link" title="Source on GitHub">
+                <iconify-icon icon="ri:github-fill" height="24" width="24"></iconify-icon>
+              </a>
+              <p class="fsdocs-summary">
+                
+              </p>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class="fsdocs-entity-name">
+            <p>
+              <a name="TcpServer">
+                <a href="/reference/suave-tcp-tcpserver.html">
+                  TcpServer
+                </a>
+              </a>
+            </p>
+          </td>
+          <td class="fsdocs-entity-xmldoc">
+            <div>
+              <div class="fsdocs-source-link" title="Copy signature (Markdown)" onclick="Clipboard_CopyTo('`cref:T:Suave.Tcp.TcpServer`')">
+                <iconify-icon icon="bi:filetype-md" height="24" width="24"></iconify-icon>
+              </div>
+              <div class="fsdocs-source-link" title="Copy signature (XML)" onclick="Clipboard_CopyTo('<see cref=\'T:Suave.Tcp.TcpServer\'/>')">
+                <iconify-icon icon="bi:filetype-xml" height="24" width="24"></iconify-icon>
+              </div>
+              <a href="https://github.com/SuaveIO/suave/tree/v4.5.0/src/Suave/Tcp.fs#L211-211" class="fsdocs-source-link" title="Source on GitHub">
+                <iconify-icon icon="ri:github-fill" height="24" width="24"></iconify-icon>
+              </a>
+              <p class="fsdocs-summary">
+                
+              </p>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class="fsdocs-entity-name">
+            <p>
+              <a name="TcpWorker<'a>">
+                <a href="/reference/suave-tcp-tcpworker-1.html">
+                  TcpWorker<'a>
+                </a>
+              </a>
+            </p>
+          </td>
+          <td class="fsdocs-entity-xmldoc">
+            <div>
+              <div class="fsdocs-source-link" title="Copy signature (Markdown)" onclick="Clipboard_CopyTo('``cref:T:Suave.Tcp.TcpWorker`1``')">
+                <iconify-icon icon="bi:filetype-md" height="24" width="24"></iconify-icon>
+              </div>
+              <div class="fsdocs-source-link" title="Copy signature (XML)" onclick="Clipboard_CopyTo('<see cref=\'T:Suave.Tcp.TcpWorker`1\'/>')">
+                <iconify-icon icon="bi:filetype-xml" height="24" width="24"></iconify-icon>
+              </div>
+              <a href="https://github.com/SuaveIO/suave/tree/v4.5.0/src/Suave/Tcp.fs#L20-20" class="fsdocs-source-link" title="Source on GitHub">
+                <iconify-icon icon="ri:github-fill" height="24" width="24"></iconify-icon>
+              </a>
+              <p class="fsdocs-summary">
+                 A TCP Worker is a thing that takes a TCP client and returns an asynchronous
+ workflow thereof.
+              </p>
+            </div>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div>
+    <h3>
+      Functions and values
+    </h3>
+    <table class="table outer-list fsdocs-member-list">
+      <thead>
+        <tr>
+          <td class="fsdocs-member-list-header">
+            Function or value
+          </td>
+          <td class="fsdocs-member-list-header">
+            Description
+          </td>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="fsdocs-member-usage">
+            <div>
+              <code onmouseout="hideTip(event, '632', 632)" onmouseover="showTip(event, '632', 632)">
+                <p>
+                  <a id="MaxBacklog">
+                    <a href="#MaxBacklog">
+                      <code><span>MaxBacklog&#32;<span></span></span></code>
+                    </a>
+                  </a>
+                </p>
+              </code>
+              <div class="fsdocs-tip" id="632">
+                <div class="member-tooltip">
+                  Full Usage: 
+                  <code><span>MaxBacklog&#32;<span></span></span></code>
+                  <br/>
+                  <br/>
+                  <span>
+                    Returns: 
+                    <code>int</code>
+                  </span>
+                  <br/>
+                </div>
+              </div>
+            </div>
+          </td>
+          <td class="fsdocs-member-xmldoc">
+            <details>
+              <summary>
+                <div class="fsdocs-summary">
+                  <div class="fsdocs-source-link" title="Copy signature (Markdown)" onclick="Clipboard_CopyTo('`cref:P:Suave.Tcp.MaxBacklog`')">
+                    <iconify-icon icon="bi:filetype-md" height="24" width="24"></iconify-icon>
+                  </div>
+                  <div class="fsdocs-source-link" title="Copy signature (XML)" onclick="Clipboard_CopyTo('<see cref=\'P:Suave.Tcp.MaxBacklog\'/>')">
+                    <iconify-icon icon="bi:filetype-xml" height="24" width="24"></iconify-icon>
+                  </div>
+                  <a href="https://github.com/SuaveIO/suave/tree/v4.5.0/src/Suave/Tcp.fs#L16-16" class="fsdocs-source-link" title="Source on GitHub">
+                    <iconify-icon icon="ri:github-fill" height="24" width="24"></iconify-icon>
+                  </a>
+                  <p class="fsdocs-summary">
+                     The max backlog of number of requests
+                  </p>
+                </div>
+              </summary>
+              <dl class="fsdocs-returns">
+                <dt>
+                  <span class="fsdocs-return-name">
+                    Returns: 
+                  </span>
+                  <code>int</code>
+                </dt>
+                <dd class="fsdocs-return-docs"></dd>
+              </dl>
+            </details>
+          </td>
+        </tr>
+        <tr>
+          <td class="fsdocs-member-usage">
+            <div>
+              <code onmouseout="hideTip(event, '633', 633)" onmouseover="showTip(event, '633', 633)">
+                <p>
+                  <a id="createConnection">
+                    <a href="#createConnection">
+                      <code><span>createConnection&#32;<span>listenSocket&#32;binding&#32;cancellationToken&#32;bufferSize</span></span></code>
+                    </a>
+                  </a>
+                </p>
+              </code>
+              <div class="fsdocs-tip" id="633">
+                <div class="member-tooltip">
+                  Full Usage: 
+                  <code><span>createConnection&#32;<span>listenSocket&#32;binding&#32;cancellationToken&#32;bufferSize</span></span></code>
+                  <br/>
+                  <br/>
+                  Parameters: 
+                  <ul>
+                    <span>
+                      <b>
+                        listenSocket
+                      </b>
+                      :
+                      <code><a href="https://learn.microsoft.com/dotnet/api/system.net.sockets.socket">Socket</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        binding
+                      </b>
+                      :
+                      <code><a href="/reference/suave-runtime-httpbinding.html">HttpBinding</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        cancellationToken
+                      </b>
+                      :
+                      <code><a href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        bufferSize
+                      </b>
+                      :
+                      <code>int</code>
+                    </span>
+                    <br/>
+                  </ul>
+                  <br/>
+                  <span>
+                    Returns: 
+                    <code><a href="/reference/suave-sockets-connection.html">Connection</a></code>
+                  </span>
+                  <br/>
+                </div>
+              </div>
+            </div>
+          </td>
+          <td class="fsdocs-member-xmldoc">
+            <dl class="fsdocs-params">
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  listenSocket
+                </span>
+                :
+                <code><a href="https://learn.microsoft.com/dotnet/api/system.net.sockets.socket">Socket</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  binding
+                </span>
+                :
+                <code><a href="/reference/suave-runtime-httpbinding.html">HttpBinding</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  cancellationToken
+                </span>
+                :
+                <code><a href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  bufferSize
+                </span>
+                :
+                <code>int</code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+            </dl>
+            <dl class="fsdocs-returns">
+              <dt>
+                <span class="fsdocs-return-name">
+                  Returns: 
+                </span>
+                <code><a href="/reference/suave-sockets-connection.html">Connection</a></code>
+              </dt>
+              <dd class="fsdocs-return-docs"></dd>
+            </dl>
+          </td>
+        </tr>
+        <tr>
+          <td class="fsdocs-member-usage">
+            <div>
+              <code onmouseout="hideTip(event, '634', 634)" onmouseover="showTip(event, '634', 634)">
+                <p>
+                  <a id="createConnectionFacade">
+                    <a href="#createConnectionFacade">
+                      <code><span>createConnectionFacade&#32;<span>tracker&#32;connectionPool&#32;listenSocket&#32;binding&#32;runtime&#32;cancellationToken&#32;bufferSize&#32;webpart</span></span></code>
+                    </a>
+                  </a>
+                </p>
+              </code>
+              <div class="fsdocs-tip" id="634">
+                <div class="member-tooltip">
+                  Full Usage: 
+                  <code><span>createConnectionFacade&#32;<span>tracker&#32;connectionPool&#32;listenSocket&#32;binding&#32;runtime&#32;cancellationToken&#32;bufferSize&#32;webpart</span></span></code>
+                  <br/>
+                  <br/>
+                  Parameters: 
+                  <ul>
+                    <span>
+                      <b>
+                        tracker
+                      </b>
+                      :
+                      <code><span><a href="/reference/suave-connectionhealthchecker-activeconnectiontracker-1.html">ActiveConnectionTracker</a>&lt;<a href="/reference/suave-connectionfacade.html">ConnectionFacade</a>&gt;</span></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        connectionPool
+                      </b>
+                      :
+                      <code><span><a href="/reference/suave-sockets-concurrentpool-1.html">ConcurrentPool</a>&lt;<a href="/reference/suave-connectionfacade.html">ConnectionFacade</a>&gt;</span></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        listenSocket
+                      </b>
+                      :
+                      <code><a href="https://learn.microsoft.com/dotnet/api/system.net.sockets.socket">Socket</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        binding
+                      </b>
+                      :
+                      <code><a href="/reference/suave-runtime-httpbinding.html">HttpBinding</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        runtime
+                      </b>
+                      :
+                      <code><a href="/reference/suave-http-httpruntime.html">HttpRuntime</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        cancellationToken
+                      </b>
+                      :
+                      <code><a href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        bufferSize
+                      </b>
+                      :
+                      <code>int</code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        webpart
+                      </b>
+                      :
+                      <code><a href="/reference/suave-http-webpart.html">WebPart</a></code>
+                    </span>
+                    <br/>
+                  </ul>
+                  <br/>
+                  <span>
+                    Returns: 
+                    <code><a href="/reference/suave-connectionfacade.html">ConnectionFacade</a></code>
+                  </span>
+                  <br/>
+                </div>
+              </div>
+            </div>
+          </td>
+          <td class="fsdocs-member-xmldoc">
+            <dl class="fsdocs-params">
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  tracker
+                </span>
+                :
+                <code><span><a href="/reference/suave-connectionhealthchecker-activeconnectiontracker-1.html">ActiveConnectionTracker</a>&lt;<a href="/reference/suave-connectionfacade.html">ConnectionFacade</a>&gt;</span></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  connectionPool
+                </span>
+                :
+                <code><span><a href="/reference/suave-sockets-concurrentpool-1.html">ConcurrentPool</a>&lt;<a href="/reference/suave-connectionfacade.html">ConnectionFacade</a>&gt;</span></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  listenSocket
+                </span>
+                :
+                <code><a href="https://learn.microsoft.com/dotnet/api/system.net.sockets.socket">Socket</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  binding
+                </span>
+                :
+                <code><a href="/reference/suave-runtime-httpbinding.html">HttpBinding</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  runtime
+                </span>
+                :
+                <code><a href="/reference/suave-http-httpruntime.html">HttpRuntime</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  cancellationToken
+                </span>
+                :
+                <code><a href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  bufferSize
+                </span>
+                :
+                <code>int</code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  webpart
+                </span>
+                :
+                <code><a href="/reference/suave-http-webpart.html">WebPart</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+            </dl>
+            <dl class="fsdocs-returns">
+              <dt>
+                <span class="fsdocs-return-name">
+                  Returns: 
+                </span>
+                <code><a href="/reference/suave-connectionfacade.html">ConnectionFacade</a></code>
+              </dt>
+              <dd class="fsdocs-return-docs"></dd>
+            </dl>
+          </td>
+        </tr>
+        <tr>
+          <td class="fsdocs-member-usage">
+            <div>
+              <code onmouseout="hideTip(event, '635', 635)" onmouseover="showTip(event, '635', 635)">
+                <p>
+                  <a id="createPools">
+                    <a href="#createPools">
+                      <code><span>createPools&#32;<span>listenSocket&#32;binding&#32;maxOps&#32;runtime&#32;cancellationToken&#32;bufferSize&#32;webpart&#32;healthCheckEnabled&#32;healthCheckIntervalMs&#32;maxConnectionAgeSeconds</span></span></code>
+                    </a>
+                  </a>
+                </p>
+              </code>
+              <div class="fsdocs-tip" id="635">
+                <div class="member-tooltip">
+                  Full Usage: 
+                  <code><span>createPools&#32;<span>listenSocket&#32;binding&#32;maxOps&#32;runtime&#32;cancellationToken&#32;bufferSize&#32;webpart&#32;healthCheckEnabled&#32;healthCheckIntervalMs&#32;maxConnectionAgeSeconds</span></span></code>
+                  <br/>
+                  <br/>
+                  Parameters: 
+                  <ul>
+                    <span>
+                      <b>
+                        listenSocket
+                      </b>
+                      :
+                      <code><a href="https://learn.microsoft.com/dotnet/api/system.net.sockets.socket">Socket</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        binding
+                      </b>
+                      :
+                      <code><a href="/reference/suave-runtime-httpbinding.html">HttpBinding</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        maxOps
+                      </b>
+                      :
+                      <code>int</code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        runtime
+                      </b>
+                      :
+                      <code><a href="/reference/suave-http-httpruntime.html">HttpRuntime</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        cancellationToken
+                      </b>
+                      :
+                      <code><a href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        bufferSize
+                      </b>
+                      :
+                      <code>int</code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        webpart
+                      </b>
+                      :
+                      <code><a href="/reference/suave-http-webpart.html">WebPart</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        healthCheckEnabled
+                      </b>
+                      :
+                      <code>bool</code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        healthCheckIntervalMs
+                      </b>
+                      :
+                      <code>int</code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        maxConnectionAgeSeconds
+                      </b>
+                      :
+                      <code>int</code>
+                    </span>
+                    <br/>
+                  </ul>
+                  <br/>
+                  <span>
+                    Returns: 
+                    <code><span><a href="/reference/suave-sockets-concurrentpool-1.html">ConcurrentPool</a>&lt;<a href="/reference/suave-connectionfacade.html">ConnectionFacade</a>&gt;</span></code>
+                  </span>
+                  <br/>
+                </div>
+              </div>
+            </div>
+          </td>
+          <td class="fsdocs-member-xmldoc">
+            <dl class="fsdocs-params">
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  listenSocket
+                </span>
+                :
+                <code><a href="https://learn.microsoft.com/dotnet/api/system.net.sockets.socket">Socket</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  binding
+                </span>
+                :
+                <code><a href="/reference/suave-runtime-httpbinding.html">HttpBinding</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  maxOps
+                </span>
+                :
+                <code>int</code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  runtime
+                </span>
+                :
+                <code><a href="/reference/suave-http-httpruntime.html">HttpRuntime</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  cancellationToken
+                </span>
+                :
+                <code><a href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  bufferSize
+                </span>
+                :
+                <code>int</code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  webpart
+                </span>
+                :
+                <code><a href="/reference/suave-http-webpart.html">WebPart</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  healthCheckEnabled
+                </span>
+                :
+                <code>bool</code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  healthCheckIntervalMs
+                </span>
+                :
+                <code>int</code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  maxConnectionAgeSeconds
+                </span>
+                :
+                <code>int</code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+            </dl>
+            <dl class="fsdocs-returns">
+              <dt>
+                <span class="fsdocs-return-name">
+                  Returns: 
+                </span>
+                <code><span><a href="/reference/suave-sockets-concurrentpool-1.html">ConcurrentPool</a>&lt;<a href="/reference/suave-connectionfacade.html">ConnectionFacade</a>&gt;</span></code>
+              </dt>
+              <dd class="fsdocs-return-docs"></dd>
+            </dl>
+          </td>
+        </tr>
+        <tr>
+          <td class="fsdocs-member-usage">
+            <div>
+              <code onmouseout="hideTip(event, '636', 636)" onmouseover="showTip(event, '636', 636)">
+                <p>
+                  <a id="createReader">
+                    <a href="#createReader">
+                      <code><span>createReader&#32;<span>transport&#32;pipe&#32;cancellationToken</span></span></code>
+                    </a>
+                  </a>
+                </p>
+              </code>
+              <div class="fsdocs-tip" id="636">
+                <div class="member-tooltip">
+                  Full Usage: 
+                  <code><span>createReader&#32;<span>transport&#32;pipe&#32;cancellationToken</span></span></code>
+                  <br/>
+                  <br/>
+                  Parameters: 
+                  <ul>
+                    <span>
+                      <b>
+                        transport
+                      </b>
+                      :
+                      <code><a href="/reference/suave-sockets-itransport.html">ITransport</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        pipe
+                      </b>
+                      :
+                      <code><a href="https://learn.microsoft.com/dotnet/api/system.io.pipelines.pipe">Pipe</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        cancellationToken
+                      </b>
+                      :
+                      <code><a href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></code>
+                    </span>
+                    <br/>
+                  </ul>
+                  <br/>
+                  <span>
+                    Returns: 
+                    <code><a href="/reference/suave-httpreader.html">HttpReader</a></code>
+                  </span>
+                  <br/>
+                </div>
+              </div>
+            </div>
+          </td>
+          <td class="fsdocs-member-xmldoc">
+            <dl class="fsdocs-params">
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  transport
+                </span>
+                :
+                <code><a href="/reference/suave-sockets-itransport.html">ITransport</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  pipe
+                </span>
+                :
+                <code><a href="https://learn.microsoft.com/dotnet/api/system.io.pipelines.pipe">Pipe</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  cancellationToken
+                </span>
+                :
+                <code><a href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+            </dl>
+            <dl class="fsdocs-returns">
+              <dt>
+                <span class="fsdocs-return-name">
+                  Returns: 
+                </span>
+                <code><a href="/reference/suave-httpreader.html">HttpReader</a></code>
+              </dt>
+              <dd class="fsdocs-return-docs"></dd>
+            </dl>
+          </td>
+        </tr>
+        <tr>
+          <td class="fsdocs-member-usage">
+            <div>
+              <code onmouseout="hideTip(event, '637', 637)" onmouseover="showTip(event, '637', 637)">
+                <p>
+                  <a id="createTransport">
+                    <a href="#createTransport">
+                      <code><span>createTransport&#32;<span>listenSocket&#32;binding&#32;cancellationToken</span></span></code>
+                    </a>
+                  </a>
+                </p>
+              </code>
+              <div class="fsdocs-tip" id="637">
+                <div class="member-tooltip">
+                  Full Usage: 
+                  <code><span>createTransport&#32;<span>listenSocket&#32;binding&#32;cancellationToken</span></span></code>
+                  <br/>
+                  <br/>
+                  Parameters: 
+                  <ul>
+                    <span>
+                      <b>
+                        listenSocket
+                      </b>
+                      :
+                      <code><a href="https://learn.microsoft.com/dotnet/api/system.net.sockets.socket">Socket</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        binding
+                      </b>
+                      :
+                      <code><a href="/reference/suave-runtime-httpbinding.html">HttpBinding</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        cancellationToken
+                      </b>
+                      :
+                      <code><a href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></code>
+                    </span>
+                    <br/>
+                  </ul>
+                  <br/>
+                  <span>
+                    Returns: 
+                    <code><a href="/reference/suave-sockets-itransport.html">ITransport</a></code>
+                  </span>
+                  <br/>
+                </div>
+              </div>
+            </div>
+          </td>
+          <td class="fsdocs-member-xmldoc">
+            <dl class="fsdocs-params">
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  listenSocket
+                </span>
+                :
+                <code><a href="https://learn.microsoft.com/dotnet/api/system.net.sockets.socket">Socket</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  binding
+                </span>
+                :
+                <code><a href="/reference/suave-runtime-httpbinding.html">HttpBinding</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  cancellationToken
+                </span>
+                :
+                <code><a href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+            </dl>
+            <dl class="fsdocs-returns">
+              <dt>
+                <span class="fsdocs-return-name">
+                  Returns: 
+                </span>
+                <code><a href="/reference/suave-sockets-itransport.html">ITransport</a></code>
+              </dt>
+              <dd class="fsdocs-return-docs"></dd>
+            </dl>
+          </td>
+        </tr>
+        <tr>
+          <td class="fsdocs-member-usage">
+            <div>
+              <code onmouseout="hideTip(event, '638', 638)" onmouseover="showTip(event, '638', 638)">
+                <p>
+                  <a id="enableRebinding">
+                    <a href="#enableRebinding">
+                      <code><span>enableRebinding&#32;<span>listenSocket</span></span></code>
+                    </a>
+                  </a>
+                </p>
+              </code>
+              <div class="fsdocs-tip" id="638">
+                <div class="member-tooltip">
+                  Full Usage: 
+                  <code><span>enableRebinding&#32;<span>listenSocket</span></span></code>
+                  <br/>
+                  <br/>
+                  Parameters: 
+                  <ul>
+                    <span>
+                      <b>
+                        listenSocket
+                      </b>
+                      :
+                      <code><a href="https://learn.microsoft.com/dotnet/api/system.net.sockets.socket">Socket</a></code>
+                    </span>
+                    <br/>
+                  </ul>
+                  <br/>
+                </div>
+              </div>
+            </div>
+          </td>
+          <td class="fsdocs-member-xmldoc">
+            <dl class="fsdocs-params">
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  listenSocket
+                </span>
+                :
+                <code><a href="https://learn.microsoft.com/dotnet/api/system.net.sockets.socket">Socket</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+            </dl>
+          </td>
+        </tr>
+        <tr>
+          <td class="fsdocs-member-usage">
+            <div>
+              <code onmouseout="hideTip(event, '639', 639)" onmouseover="showTip(event, '639', 639)">
+                <p>
+                  <a id="runServer">
+                    <a href="#runServer">
+                      <code><span>runServer&#32;<span>maxConcurrentOps&#32;bufferSize&#32;binding&#32;runtime&#32;cancellationToken&#32;webpart&#32;healthCheckEnabled&#32;healthCheckIntervalMs&#32;maxConnectionAgeSeconds&#32;startData&#32;acceptingConnections</span></span></code>
+                    </a>
+                  </a>
+                </p>
+              </code>
+              <div class="fsdocs-tip" id="639">
+                <div class="member-tooltip">
+                  Full Usage: 
+                  <code><span>runServer&#32;<span>maxConcurrentOps&#32;bufferSize&#32;binding&#32;runtime&#32;cancellationToken&#32;webpart&#32;healthCheckEnabled&#32;healthCheckIntervalMs&#32;maxConnectionAgeSeconds&#32;startData&#32;acceptingConnections</span></span></code>
+                  <br/>
+                  <br/>
+                  Parameters: 
+                  <ul>
+                    <span>
+                      <b>
+                        maxConcurrentOps
+                      </b>
+                      :
+                      <code>int</code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        bufferSize
+                      </b>
+                      :
+                      <code>int</code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        binding
+                      </b>
+                      :
+                      <code><a href="/reference/suave-runtime-socketbinding.html">SocketBinding</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        runtime
+                      </b>
+                      :
+                      <code><a href="/reference/suave-http-httpruntime.html">HttpRuntime</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        cancellationToken
+                      </b>
+                      :
+                      <code><a href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        webpart
+                      </b>
+                      :
+                      <code><a href="/reference/suave-http-webpart.html">WebPart</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        healthCheckEnabled
+                      </b>
+                      :
+                      <code>bool</code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        healthCheckIntervalMs
+                      </b>
+                      :
+                      <code>int</code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        maxConnectionAgeSeconds
+                      </b>
+                      :
+                      <code>int</code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        startData
+                      </b>
+                      :
+                      <code><a href="/reference/suave-tcp-starteddata.html">StartedData</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        acceptingConnections
+                      </b>
+                      :
+                      <code><span><a href="/reference/suave-utils-asyncresultcell-1.html">AsyncResultCell</a>&lt;<a href="/reference/suave-tcp-starteddata.html">StartedData</a>&gt;</span></code>
+                    </span>
+                    <br/>
+                  </ul>
+                  <br/>
+                  <span>
+                    Returns: 
+                    <code><a href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></code>
+                  </span>
+                  <br/>
+                </div>
+              </div>
+            </div>
+          </td>
+          <td class="fsdocs-member-xmldoc">
+            <details>
+              <summary>
+                <div class="fsdocs-summary">
+                  <div class="fsdocs-source-link" title="Copy signature (Markdown)" onclick="Clipboard_CopyTo('`cref:M:Suave.Tcp.runServer`')">
+                    <iconify-icon icon="bi:filetype-md" height="24" width="24"></iconify-icon>
+                  </div>
+                  <div class="fsdocs-source-link" title="Copy signature (XML)" onclick="Clipboard_CopyTo('<see cref=\'M:Suave.Tcp.runServer\'/>')">
+                    <iconify-icon icon="bi:filetype-xml" height="24" width="24"></iconify-icon>
+                  </div>
+                  <a href="https://github.com/SuaveIO/suave/tree/v4.5.0/src/Suave/Tcp.fs#L525-525" class="fsdocs-source-link" title="Source on GitHub">
+                    <iconify-icon icon="ri:github-fill" height="24" width="24"></iconify-icon>
+                  </a>
+                  <p class="fsdocs-summary">
+                     Backwards-compatible single-acceptor entry point.
+                  </p>
+                </div>
+              </summary>
+              <dl class="fsdocs-params">
+                <dt class="fsdocs-param">
+                  <span class="fsdocs-param-name">
+                    maxConcurrentOps
+                  </span>
+                  :
+                  <code>int</code>
+                </dt>
+                <dd class="fsdocs-param-docs"></dd>
+                <dt class="fsdocs-param">
+                  <span class="fsdocs-param-name">
+                    bufferSize
+                  </span>
+                  :
+                  <code>int</code>
+                </dt>
+                <dd class="fsdocs-param-docs"></dd>
+                <dt class="fsdocs-param">
+                  <span class="fsdocs-param-name">
+                    binding
+                  </span>
+                  :
+                  <code><a href="/reference/suave-runtime-socketbinding.html">SocketBinding</a></code>
+                </dt>
+                <dd class="fsdocs-param-docs"></dd>
+                <dt class="fsdocs-param">
+                  <span class="fsdocs-param-name">
+                    runtime
+                  </span>
+                  :
+                  <code><a href="/reference/suave-http-httpruntime.html">HttpRuntime</a></code>
+                </dt>
+                <dd class="fsdocs-param-docs"></dd>
+                <dt class="fsdocs-param">
+                  <span class="fsdocs-param-name">
+                    cancellationToken
+                  </span>
+                  :
+                  <code><a href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></code>
+                </dt>
+                <dd class="fsdocs-param-docs"></dd>
+                <dt class="fsdocs-param">
+                  <span class="fsdocs-param-name">
+                    webpart
+                  </span>
+                  :
+                  <code><a href="/reference/suave-http-webpart.html">WebPart</a></code>
+                </dt>
+                <dd class="fsdocs-param-docs"></dd>
+                <dt class="fsdocs-param">
+                  <span class="fsdocs-param-name">
+                    healthCheckEnabled
+                  </span>
+                  :
+                  <code>bool</code>
+                </dt>
+                <dd class="fsdocs-param-docs"></dd>
+                <dt class="fsdocs-param">
+                  <span class="fsdocs-param-name">
+                    healthCheckIntervalMs
+                  </span>
+                  :
+                  <code>int</code>
+                </dt>
+                <dd class="fsdocs-param-docs"></dd>
+                <dt class="fsdocs-param">
+                  <span class="fsdocs-param-name">
+                    maxConnectionAgeSeconds
+                  </span>
+                  :
+                  <code>int</code>
+                </dt>
+                <dd class="fsdocs-param-docs"></dd>
+                <dt class="fsdocs-param">
+                  <span class="fsdocs-param-name">
+                    startData
+                  </span>
+                  :
+                  <code><a href="/reference/suave-tcp-starteddata.html">StartedData</a></code>
+                </dt>
+                <dd class="fsdocs-param-docs"></dd>
+                <dt class="fsdocs-param">
+                  <span class="fsdocs-param-name">
+                    acceptingConnections
+                  </span>
+                  :
+                  <code><span><a href="/reference/suave-utils-asyncresultcell-1.html">AsyncResultCell</a>&lt;<a href="/reference/suave-tcp-starteddata.html">StartedData</a>&gt;</span></code>
+                </dt>
+                <dd class="fsdocs-param-docs"></dd>
+              </dl>
+              <dl class="fsdocs-returns">
+                <dt>
+                  <span class="fsdocs-return-name">
+                    Returns: 
+                  </span>
+                  <code><a href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></code>
+                </dt>
+                <dd class="fsdocs-return-docs"></dd>
+              </dl>
+            </details>
+          </td>
+        </tr>
+        <tr>
+          <td class="fsdocs-member-usage">
+            <div>
+              <code onmouseout="hideTip(event, '640', 640)" onmouseover="showTip(event, '640', 640)">
+                <p>
+                  <a id="runServerEx">
+                    <a href="#runServerEx">
+                      <code><span>runServerEx&#32;<span>acceptorCount&#32;maxConcurrentOps&#32;bufferSize&#32;binding&#32;runtime&#32;cancellationToken&#32;webpart&#32;healthCheckEnabled&#32;healthCheckIntervalMs&#32;maxConnectionAgeSeconds&#32;startData&#32;acceptingConnections</span></span></code>
+                    </a>
+                  </a>
+                </p>
+              </code>
+              <div class="fsdocs-tip" id="640">
+                <div class="member-tooltip">
+                  Full Usage: 
+                  <code><span>runServerEx&#32;<span>acceptorCount&#32;maxConcurrentOps&#32;bufferSize&#32;binding&#32;runtime&#32;cancellationToken&#32;webpart&#32;healthCheckEnabled&#32;healthCheckIntervalMs&#32;maxConnectionAgeSeconds&#32;startData&#32;acceptingConnections</span></span></code>
+                  <br/>
+                  <br/>
+                  Parameters: 
+                  <ul>
+                    <span>
+                      <b>
+                        acceptorCount
+                      </b>
+                      :
+                      <code>int</code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        maxConcurrentOps
+                      </b>
+                      :
+                      <code>int</code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        bufferSize
+                      </b>
+                      :
+                      <code>int</code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        binding
+                      </b>
+                      :
+                      <code><a href="/reference/suave-runtime-socketbinding.html">SocketBinding</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        runtime
+                      </b>
+                      :
+                      <code><a href="/reference/suave-http-httpruntime.html">HttpRuntime</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        cancellationToken
+                      </b>
+                      :
+                      <code><a href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        webpart
+                      </b>
+                      :
+                      <code><a href="/reference/suave-http-webpart.html">WebPart</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        healthCheckEnabled
+                      </b>
+                      :
+                      <code>bool</code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        healthCheckIntervalMs
+                      </b>
+                      :
+                      <code>int</code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        maxConnectionAgeSeconds
+                      </b>
+                      :
+                      <code>int</code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        startData
+                      </b>
+                      :
+                      <code><a href="/reference/suave-tcp-starteddata.html">StartedData</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        acceptingConnections
+                      </b>
+                      :
+                      <code><span><a href="/reference/suave-utils-asyncresultcell-1.html">AsyncResultCell</a>&lt;<a href="/reference/suave-tcp-starteddata.html">StartedData</a>&gt;</span></code>
+                    </span>
+                    <br/>
+                  </ul>
+                  <br/>
+                  <span>
+                    Returns: 
+                    <code><a href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></code>
+                  </span>
+                  <br/>
+                </div>
+              </div>
+            </div>
+          </td>
+          <td class="fsdocs-member-xmldoc">
+            <dl class="fsdocs-params">
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  acceptorCount
+                </span>
+                :
+                <code>int</code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  maxConcurrentOps
+                </span>
+                :
+                <code>int</code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  bufferSize
+                </span>
+                :
+                <code>int</code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  binding
+                </span>
+                :
+                <code><a href="/reference/suave-runtime-socketbinding.html">SocketBinding</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  runtime
+                </span>
+                :
+                <code><a href="/reference/suave-http-httpruntime.html">HttpRuntime</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  cancellationToken
+                </span>
+                :
+                <code><a href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  webpart
+                </span>
+                :
+                <code><a href="/reference/suave-http-webpart.html">WebPart</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  healthCheckEnabled
+                </span>
+                :
+                <code>bool</code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  healthCheckIntervalMs
+                </span>
+                :
+                <code>int</code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  maxConnectionAgeSeconds
+                </span>
+                :
+                <code>int</code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  startData
+                </span>
+                :
+                <code><a href="/reference/suave-tcp-starteddata.html">StartedData</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  acceptingConnections
+                </span>
+                :
+                <code><span><a href="/reference/suave-utils-asyncresultcell-1.html">AsyncResultCell</a>&lt;<a href="/reference/suave-tcp-starteddata.html">StartedData</a>&gt;</span></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+            </dl>
+            <dl class="fsdocs-returns">
+              <dt>
+                <span class="fsdocs-return-name">
+                  Returns: 
+                </span>
+                <code><a href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></code>
+              </dt>
+              <dd class="fsdocs-return-docs"></dd>
+            </dl>
+          </td>
+        </tr>
+        <tr>
+          <td class="fsdocs-member-usage">
+            <div>
+              <code onmouseout="hideTip(event, '641', 641)" onmouseover="showTip(event, '641', 641)">
+                <p>
+                  <a id="shutdownDrainTimeout">
+                    <a href="#shutdownDrainTimeout">
+                      <code><span>shutdownDrainTimeout&#32;<span></span></span></code>
+                    </a>
+                  </a>
+                </p>
+              </code>
+              <div class="fsdocs-tip" id="641">
+                <div class="member-tooltip">
+                  Full Usage: 
+                  <code><span>shutdownDrainTimeout&#32;<span></span></span></code>
+                  <br/>
+                  <br/>
+                  <span>
+                    Returns: 
+                    <code><a href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></code>
+                  </span>
+                  <br/>
+                </div>
+              </div>
+            </div>
+          </td>
+          <td class="fsdocs-member-xmldoc">
+            <details>
+              <summary>
+                <div class="fsdocs-summary">
+                  <div class="fsdocs-source-link" title="Copy signature (Markdown)" onclick="Clipboard_CopyTo('`cref:P:Suave.Tcp.shutdownDrainTimeout`')">
+                    <iconify-icon icon="bi:filetype-md" height="24" width="24"></iconify-icon>
+                  </div>
+                  <div class="fsdocs-source-link" title="Copy signature (XML)" onclick="Clipboard_CopyTo('<see cref=\'P:Suave.Tcp.shutdownDrainTimeout\'/>')">
+                    <iconify-icon icon="bi:filetype-xml" height="24" width="24"></iconify-icon>
+                  </div>
+                  <a href="https://github.com/SuaveIO/suave/tree/v4.5.0/src/Suave/Tcp.fs#L243-243" class="fsdocs-source-link" title="Source on GitHub">
+                    <iconify-icon icon="ri:github-fill" height="24" width="24"></iconify-icon>
+                  </a>
+                  <p class="fsdocs-summary">
+                     How long a shutting-down server waits for the connections it is still
+ serving before it stops waiting for them. Connections are served as
+ fire-and-forget tasks, so without this wait the server task would complete
+ while requests are still being answered; the bound is what keeps a wedged
+ connection from holding shutdown up for ever.
+                  </p>
+                </div>
+              </summary>
+              <dl class="fsdocs-returns">
+                <dt>
+                  <span class="fsdocs-return-name">
+                    Returns: 
+                  </span>
+                  <code><a href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></code>
+                </dt>
+                <dd class="fsdocs-return-docs"></dd>
+              </dl>
+            </details>
+          </td>
+        </tr>
+        <tr>
+          <td class="fsdocs-member-usage">
+            <div>
+              <code onmouseout="hideTip(event, '642', 642)" onmouseover="showTip(event, '642', 642)">
+                <p>
+                  <a id="startTcpIpServer">
+                    <a href="#startTcpIpServer">
+                      <code><span>startTcpIpServer&#32;<span>binding&#32;runServer</span></span></code>
+                    </a>
+                  </a>
+                </p>
+              </code>
+              <div class="fsdocs-tip" id="642">
+                <div class="member-tooltip">
+                  Full Usage: 
+                  <code><span>startTcpIpServer&#32;<span>binding&#32;runServer</span></span></code>
+                  <br/>
+                  <br/>
+                  Parameters: 
+                  <ul>
+                    <span>
+                      <b>
+                        binding
+                      </b>
+                      :
+                      <code><a href="/reference/suave-runtime-socketbinding.html">SocketBinding</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        runServer
+                      </b>
+                      :
+                      <code><a href="/reference/suave-tcp-tcpserver.html">TcpServer</a></code>
+                    </span>
+                    <br/>
+                  </ul>
+                  <br/>
+                  <span>
+                    Returns: 
+                    <code><span><span><a href="https://fsharp.github.io/fsharp-core-docs/reference/fsharp-control-fsharpasync-1">Async</a>&lt;<span><a href="/reference/suave-tcp-starteddata.html">StartedData</a>&#32;option</span>&gt;</span>&#32;*&#32;<a href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></span></code>
+                  </span>
+                  <br/>
+                </div>
+              </div>
+            </div>
+          </td>
+          <td class="fsdocs-member-xmldoc">
+            <dl class="fsdocs-params">
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  binding
+                </span>
+                :
+                <code><a href="/reference/suave-runtime-socketbinding.html">SocketBinding</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+              <dt class="fsdocs-param">
+                <span class="fsdocs-param-name">
+                  runServer
+                </span>
+                :
+                <code><a href="/reference/suave-tcp-tcpserver.html">TcpServer</a></code>
+              </dt>
+              <dd class="fsdocs-param-docs"></dd>
+            </dl>
+            <dl class="fsdocs-returns">
+              <dt>
+                <span class="fsdocs-return-name">
+                  Returns: 
+                </span>
+                <code><span><span><a href="https://fsharp.github.io/fsharp-core-docs/reference/fsharp-control-fsharpasync-1">Async</a>&lt;<span><a href="/reference/suave-tcp-starteddata.html">StartedData</a>&#32;option</span>&gt;</span>&#32;*&#32;<a href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></span></code>
+              </dt>
+              <dd class="fsdocs-return-docs"></dd>
+            </dl>
+          </td>
+        </tr>
+        <tr>
+          <td class="fsdocs-member-usage">
+            <div>
+              <code onmouseout="hideTip(event, '643', 643)" onmouseover="showTip(event, '643', 643)">
+                <p>
+                  <a id="startTcpIpServerAsync">
+                    <a href="#startTcpIpServerAsync">
+                      <code><span>startTcpIpServerAsync&#32;<span>binding&#32;runServer</span></span></code>
+                    </a>
+                  </a>
+                </p>
+              </code>
+              <div class="fsdocs-tip" id="643">
+                <div class="member-tooltip">
+                  Full Usage: 
+                  <code><span>startTcpIpServerAsync&#32;<span>binding&#32;runServer</span></span></code>
+                  <br/>
+                  <br/>
+                  Parameters: 
+                  <ul>
+                    <span>
+                      <b>
+                        binding
+                      </b>
+                      :
+                      <code><a href="/reference/suave-runtime-socketbinding.html">SocketBinding</a></code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        runServer
+                      </b>
+                      :
+                      <code><a href="/reference/suave-tcp-tcpserver.html">TcpServer</a></code>
+                    </span>
+                    <br/>
+                  </ul>
+                  <br/>
+                  <span>
+                    Returns: 
+                    <code><span><span><a href="https://fsharp.github.io/fsharp-core-docs/reference/fsharp-control-fsharpasync-1">Async</a>&lt;<span><a href="/reference/suave-tcp-starteddata.html">StartedData</a>&#32;option</span>&gt;</span>&#32;*&#32;<a href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></span></code>
+                  </span>
+                  <br/>
+                </div>
+              </div>
+            </div>
+          </td>
+          <td class="fsdocs-member-xmldoc">
+            <details>
+              <summary>
+                <div class="fsdocs-summary">
+                  <div class="fsdocs-source-link" title="Copy signature (Markdown)" onclick="Clipboard_CopyTo('`cref:M:Suave.Tcp.startTcpIpServerAsync`')">
+                    <iconify-icon icon="bi:filetype-md" height="24" width="24"></iconify-icon>
+                  </div>
+                  <div class="fsdocs-source-link" title="Copy signature (XML)" onclick="Clipboard_CopyTo('<see cref=\'M:Suave.Tcp.startTcpIpServerAsync\'/>')">
+                    <iconify-icon icon="bi:filetype-xml" height="24" width="24"></iconify-icon>
+                  </div>
+                  <a href="https://github.com/SuaveIO/suave/tree/v4.5.0/src/Suave/Tcp.fs#L534-534" class="fsdocs-source-link" title="Source on GitHub">
+                    <iconify-icon icon="ri:github-fill" height="24" width="24"></iconify-icon>
+                  </a>
+                  <p class="fsdocs-summary">
+                     Start a new TCP server with a specific IP, Port and with a serve_client worker
+ returning an async workflow whose result can be awaited (for when the tcp server has started
+ listening to its address/port combination), and an asynchronous workflow that
+ yields when the full server is cancelled. If the 'has started listening' workflow
+ returns None, then the start timeout expired.
+                  </p>
+                </div>
+              </summary>
+              <dl class="fsdocs-params">
+                <dt class="fsdocs-param">
+                  <span class="fsdocs-param-name">
+                    binding
+                  </span>
+                  :
+                  <code><a href="/reference/suave-runtime-socketbinding.html">SocketBinding</a></code>
+                </dt>
+                <dd class="fsdocs-param-docs"></dd>
+                <dt class="fsdocs-param">
+                  <span class="fsdocs-param-name">
+                    runServer
+                  </span>
+                  :
+                  <code><a href="/reference/suave-tcp-tcpserver.html">TcpServer</a></code>
+                </dt>
+                <dd class="fsdocs-param-docs"></dd>
+              </dl>
+              <dl class="fsdocs-returns">
+                <dt>
+                  <span class="fsdocs-return-name">
+                    Returns: 
+                  </span>
+                  <code><span><span><a href="https://fsharp.github.io/fsharp-core-docs/reference/fsharp-control-fsharpasync-1">Async</a>&lt;<span><a href="/reference/suave-tcp-starteddata.html">StartedData</a>&#32;option</span>&gt;</span>&#32;*&#32;<a href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></span></code>
+                </dt>
+                <dd class="fsdocs-return-docs"></dd>
+              </dl>
+            </details>
+          </td>
+        </tr>
+        <tr>
+          <td class="fsdocs-member-usage">
+            <div>
+              <code onmouseout="hideTip(event, '644', 644)" onmouseover="showTip(event, '644', 644)">
+                <p>
+                  <a id="stopTcp">
+                    <a href="#stopTcp">
+                      <code><span>stopTcp&#32;<span>reason&#32;socket</span></span></code>
+                    </a>
+                  </a>
+                </p>
+              </code>
+              <div class="fsdocs-tip" id="644">
+                <div class="member-tooltip">
+                  Full Usage: 
+                  <code><span>stopTcp&#32;<span>reason&#32;socket</span></span></code>
+                  <br/>
+                  <br/>
+                  Parameters: 
+                  <ul>
+                    <span>
+                      <b>
+                        reason
+                      </b>
+                      :
+                      <code>string</code>
+                    </span>
+                    <br/>
+                    <span>
+                      <b>
+                        socket
+                      </b>
+                      :
+                      <code><a href="https://learn.microsoft.com/dotnet/api/system.net.sockets.socket">Socket</a></code>
+                    </span>
+                    <br/>
+                  </ul>
+                  <br/>
+                </div>
+              </div>
+            </div>
+          </td>
+          <td class="fsdocs-member-xmldoc">
+            <details>
+              <summary>
+                <div class="fsdocs-summary">
+                  <div class="fsdocs-source-link" title="Copy signature (Markdown)" onclick="Clipboard_CopyTo('`cref:M:Suave.Tcp.stopTcp`')">
+                    <iconify-icon icon="bi:filetype-md" height="24" width="24"></iconify-icon>
+                  </div>
+                  <div class="fsdocs-source-link" title="Copy signature (XML)" onclick="Clipboard_CopyTo('<see cref=\'M:Suave.Tcp.stopTcp\'/>')">
+                    <iconify-icon icon="bi:filetype-xml" height="24" width="24"></iconify-icon>
+                  </div>
+                  <a href="https://github.com/SuaveIO/suave/tree/v4.5.0/src/Suave/Tcp.fs#L33-33" class="fsdocs-source-link" title="Source on GitHub">
+                    <iconify-icon icon="ri:github-fill" height="24" width="24"></iconify-icon>
+                  </a>
+                  <p class="fsdocs-summary">
+                     Stop the TCP listener server
+                  </p>
+                </div>
+              </summary>
+              <dl class="fsdocs-params">
+                <dt class="fsdocs-param">
+                  <span class="fsdocs-param-name">
+                    reason
+                  </span>
+                  :
+                  <code>string</code>
+                </dt>
+                <dd class="fsdocs-param-docs"></dd>
+                <dt class="fsdocs-param">
+                  <span class="fsdocs-param-name">
+                    socket
+                  </span>
+                  :
+                  <code><a href="https://learn.microsoft.com/dotnet/api/system.net.sockets.socket">Socket</a></code>
+                </dt>
+                <dd class="fsdocs-param-docs"></dd>
+              </dl>
+            </details>
+          </td>
+        </tr>
+        <tr>
+          <td class="fsdocs-member-usage">
+            <div>
+              <code onmouseout="hideTip(event, '645', 645)" onmouseover="showTip(event, '645', 645)">
+                <p>
+                  <a id="tlsHandshakeTimeout">
+                    <a href="#tlsHandshakeTimeout">
+                      <code><span>tlsHandshakeTimeout&#32;<span></span></span></code>
+                    </a>
+                  </a>
+                </p>
+              </code>
+              <div class="fsdocs-tip" id="645">
+                <div class="member-tooltip">
+                  Full Usage: 
+                  <code><span>tlsHandshakeTimeout&#32;<span></span></span></code>
+                  <br/>
+                  <br/>
+                  <span>
+                    Returns: 
+                    <code><a href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></code>
+                  </span>
+                  <br/>
+                </div>
+              </div>
+            </div>
+          </td>
+          <td class="fsdocs-member-xmldoc">
+            <details>
+              <summary>
+                <div class="fsdocs-summary">
+                  <div class="fsdocs-source-link" title="Copy signature (Markdown)" onclick="Clipboard_CopyTo('`cref:P:Suave.Tcp.tlsHandshakeTimeout`')">
+                    <iconify-icon icon="bi:filetype-md" height="24" width="24"></iconify-icon>
+                  </div>
+                  <div class="fsdocs-source-link" title="Copy signature (XML)" onclick="Clipboard_CopyTo('<see cref=\'P:Suave.Tcp.tlsHandshakeTimeout\'/>')">
+                    <iconify-icon icon="bi:filetype-xml" height="24" width="24"></iconify-icon>
+                  </div>
+                  <a href="https://github.com/SuaveIO/suave/tree/v4.5.0/src/Suave/Tcp.fs#L250-250" class="fsdocs-source-link" title="Source on GitHub">
+                    <iconify-icon icon="ri:github-fill" height="24" width="24"></iconify-icon>
+                  </a>
+                  <p class="fsdocs-summary">
+                     How long a client on an HTTPS binding may take to complete the TLS
+ handshake. A connection that has not finished it by then is closed, so a
+ client that connects and stays silent cannot hold a connection open.
+ Applies to every HTTPS binding in the process; set it before starting the
+ server.
+                  </p>
+                </div>
+              </summary>
+              <dl class="fsdocs-returns">
+                <dt>
+                  <span class="fsdocs-return-name">
+                    Returns: 
+                  </span>
+                  <code><a href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></code>
+                </dt>
+                <dd class="fsdocs-return-docs"></dd>
+              </dl>
+            </details>
+          </td>
+        </tr>
+        <tr>
+          <td class="fsdocs-member-usage">
+            <div>
+              <code onmouseout="hideTip(event, '646', 646)" onmouseover="showTip(event, '646', 646)">
+                <p>
+                  <a id="tryEnableReusePort">
+                    <a href="#tryEnableReusePort">
+                      <code><span>tryEnableReusePort&#32;<span>listenSocket</span></span></code>
+                    </a>
+                  </a>
+                </p>
+              </code>
+              <div class="fsdocs-tip" id="646">
+                <div class="member-tooltip">
+                  Full Usage: 
+                  <code><span>tryEnableReusePort&#32;<span>listenSocket</span></span></code>
+                  <br/>
+                  <br/>
+                  Parameters: 
+                  <ul>
+                    <span>
+                      <b>
+                        listenSocket
+                      </b>
+                      :
+                      <code><a href="https://learn.microsoft.com/dotnet/api/system.net.sockets.socket">Socket</a></code>
+                    </span>
+                    <br/>
+                  </ul>
+                  <br/>
+                  <span>
+                    Returns: 
+                    <code>bool</code>
+                  </span>
+                  <br/>
+                </div>
+              </div>
+            </div>
+          </td>
+          <td class="fsdocs-member-xmldoc">
+            <details>
+              <summary>
+                <div class="fsdocs-summary">
+                  <div class="fsdocs-source-link" title="Copy signature (Markdown)" onclick="Clipboard_CopyTo('`cref:M:Suave.Tcp.tryEnableReusePort`')">
+                    <iconify-icon icon="bi:filetype-md" height="24" width="24"></iconify-icon>
+                  </div>
+                  <div class="fsdocs-source-link" title="Copy signature (XML)" onclick="Clipboard_CopyTo('<see cref=\'M:Suave.Tcp.tryEnableReusePort\'/>')">
+                    <iconify-icon icon="bi:filetype-xml" height="24" width="24"></iconify-icon>
+                  </div>
+                  <a href="https://github.com/SuaveIO/suave/tree/v4.5.0/src/Suave/Tcp.fs#L228-228" class="fsdocs-source-link" title="Source on GitHub">
+                    <iconify-icon icon="ri:github-fill" height="24" width="24"></iconify-icon>
+                  </a>
+                  <p class="fsdocs-summary">
+                     Enable SO_REUSEPORT on the listen socket so that multiple sockets can be
+ bound to the same address+port and the kernel will load-balance incoming
+ connections across them. Returns true on platforms that support it (Linux
+ 3.9+, macOS, BSD) and on which setsockopt succeeded; false otherwise
+ (notably Windows, where the semantically-similar SO_REUSEADDR is not a
+ safe substitute and we fall back to a single acceptor).
+                  </p>
+                </div>
+              </summary>
+              <dl class="fsdocs-params">
+                <dt class="fsdocs-param">
+                  <span class="fsdocs-param-name">
+                    listenSocket
+                  </span>
+                  :
+                  <code><a href="https://learn.microsoft.com/dotnet/api/system.net.sockets.socket">Socket</a></code>
+                </dt>
+                <dd class="fsdocs-param-docs"></dd>
+              </dl>
+              <dl class="fsdocs-returns">
+                <dt>
+                  <span class="fsdocs-return-name">
+                    Returns: 
+                  </span>
+                  <code>bool</code>
+                </dt>
+                <dd class="fsdocs-return-docs"></dd>
+              </dl>
+            </details>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+</div>
+        
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="/docs/">Documentation</a>
+        <a href="/docs/recipes/">Recipes</a>
+        <a href="/reference/">API Reference</a>
+        <a href="/docs/faq.html">FAQ</a>
+        <a href="https://github.com/SuaveIO/suave" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.nuget.org/packages/Suave/" target="_blank" rel="noopener">NuGet</a>
+        <a href="https://github.com/SuaveIO/suave/blob/master/LICENSE" target="_blank" rel="noopener">License</a>
+      </div>
+      <p>&copy; 2026 Suave. Open source, Apache-2.0 licensed.</p>
+      <p>API pages generated with <a href="https://fsprojects.github.io/FSharp.Formatting/" target="_blank" rel="noopener">FSharp.Formatting</a>.</p>
+    </div>
+  </footer>
+  <script src="/js/main.js"></script>
+</body>
+</html>

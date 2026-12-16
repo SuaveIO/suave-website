@@ -1,33 +1,51 @@
 #!/usr/bin/env bash
-# Generate Suave API reference into website/content/reference using fsdocs.
+# Generate the Suave API reference into content/reference using fsdocs, from a
+# Suave checkout (its source and XML docs):
+#   scripts/generate-api-docs.sh ../suave
+#   SUAVE_SRC=../suave scripts/generate-api-docs.sh
+# "Source on GitHub" links point at the checkout's tag when it is on one (a
+# release), else at SUAVE_REF (default master).
 # Absolute project paths are required (Ionide ProjInfo URI resolution).
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+SUAVE_SRC="${1:-${SUAVE_SRC:-}}"
+[[ -n "$SUAVE_SRC" && -f "$SUAVE_SRC/src/Suave/Suave.fsproj" ]] || {
+  echo "usage: scripts/generate-api-docs.sh <path to a Suave checkout>" >&2; exit 1; }
+SUAVE_SRC="$(cd "$SUAVE_SRC" && pwd)"
+SUAVE_REF="$(git -C "$SUAVE_SRC" describe --tags --exact-match 2>/dev/null || echo "${SUAVE_REF:-master}")"
 cd "$ROOT"
 
 dotnet tool restore
 
-echo "Building libraries (Release)..."
-dotnet build -c Release "$ROOT/src/Suave/Suave.fsproj"
-dotnet build -c Release "$ROOT/src/Suave.Json/Suave.Json.fsproj"
-dotnet build -c Release "$ROOT/src/Suave.DotLiquid/Suave.DotLiquid.fsproj"
+echo "Building libraries (Release) in $SUAVE_SRC ..."
+(cd "$SUAVE_SRC" && dotnet tool restore && dotnet paket restore)
+dotnet build -c Release "$SUAVE_SRC/src/Suave/Suave.fsproj"
+dotnet build -c Release "$SUAVE_SRC/src/Suave.Json/Suave.Json.fsproj"
+dotnet build -c Release "$SUAVE_SRC/src/Suave.DotLiquid/Suave.DotLiquid.fsproj"
 
 OUT_TMP="$ROOT/tmp/fsdocs-out"
-DEST="$ROOT/website/content/reference"
+DEST="$ROOT/content/reference"
 rm -rf "$OUT_TMP"
 mkdir -p "$OUT_TMP"
 
-echo "Running fsdocs..."
+# fsdocs names the collection (shown in page titles) after the folder it runs
+# in, so it runs in one named suave, whatever the checkout is called.
+echo "Running fsdocs (source links at $SUAVE_REF)..."
+mkdir -p "$ROOT/tmp/suave"
+cd "$ROOT/tmp/suave"
 dotnet fsdocs build \
   --input "$ROOT/docs-api" \
   --output "$OUT_TMP" \
   --projects \
-    "$ROOT/src/Suave/Suave.fsproj" \
-    "$ROOT/src/Suave.Json/Suave.Json.fsproj" \
-    "$ROOT/src/Suave.DotLiquid/Suave.DotLiquid.fsproj" \
+    "$SUAVE_SRC/src/Suave/Suave.fsproj" \
+    "$SUAVE_SRC/src/Suave.Json/Suave.Json.fsproj" \
+    "$SUAVE_SRC/src/Suave.DotLiquid/Suave.DotLiquid.fsproj" \
   --parameters root /reference/ \
+  --sourcefolder "$SUAVE_SRC" \
+  --sourcerepo "https://github.com/SuaveIO/suave/tree/$SUAVE_REF" \
   --properties Configuration=Release
+cd "$ROOT"
 
 echo "Installing into $DEST ..."
 rm -rf "$DEST"
@@ -40,7 +58,7 @@ if [[ -d "$OUT_TMP/content" ]]; then
 fi
 
 # fsdocs emits links as {root}reference/...; with root=/reference/ that becomes
-# /reference/reference/... — rewrite after flattening into website/content/reference.
+# /reference/reference/... — rewrite after flattening into content/reference.
 find "$DEST" -type f \( -name '*.html' -o -name '*.js' -o -name '*.json' \) -print0 \
   | xargs -0 perl -pi -e 's#/reference/reference/#/reference/#g'
 
@@ -63,4 +81,4 @@ done
 
 "$ROOT/scripts/generate-sitemap.sh"
 
-echo "API docs ready at website/content/reference ($(find "$DEST" -name '*.html' | wc -l | tr -d ' ') HTML files)."
+echo "API docs ready at content/reference ($(find "$DEST" -name '*.html' | wc -l | tr -d ' ') HTML files)."

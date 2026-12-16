@@ -1,11 +1,12 @@
 #!/usr/bin/env bash
-# Write website/content/sitemap.xml: every page of the site, the API reference
+# Write content/sitemap.xml: every page of the site, the API reference
 # included when it has been generated. A page's lastmod is the date of its last
-# commit; generated pages (the reference) take today's date.
+# commit that changed it (moving it does not count); generated pages (the
+# reference) take today's date.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-CONTENT="$ROOT/website/content"
+CONTENT="$ROOT/content"
 OUT="$CONTENT/sitemap.xml"
 TODAY="$(date -u +%Y-%m-%d)"
 
@@ -19,11 +20,11 @@ TODAY="$(date -u +%Y-%m-%d)"
       */index.html) path="${rel%index.html}" ;;
       *) path="$rel" ;;
     esac
-    date="$(git -C "$ROOT" log -1 --format=%cs -- "website/content/$rel" 2>/dev/null || true)"
+    date="$(git -C "$ROOT" log -1 --format=%cs --follow --diff-filter=AM -- "content/$rel" 2>/dev/null || true)"
     [[ -n "$date" ]] || date="$TODAY"
     printf '  <url><loc>https://suave.io/%s</loc><lastmod>%s</lastmod></url>\n' "$path" "$date"
   done
   echo '</urlset>'
 } > "$OUT"
 
-echo "Sitemap: $(grep -c '<loc>' "$OUT") pages in website/content/sitemap.xml"
+echo "Sitemap: $(grep -c '<loc>' "$OUT") pages in content/sitemap.xml"

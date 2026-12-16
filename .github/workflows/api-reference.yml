@@ -73,12 +73,24 @@ jobs:
           path: tmp/suave-src
 
       - uses: actions/setup-dotnet@v5
+        id: dotnet
         if: steps.release.outputs.skip != 'true'
         with:
           # The 10.0.1xx band, which builds Suave 4.5.0. SDK 10.0.4xx's F#
           # compiler makes a mismatch between Http.fsi and Http.fs (the
           # RequireQualifiedAccess attribute on HttpMethod) an error, FS3888.
           dotnet-version: 10.0.1xx
+
+      - name: Use that SDK
+        if: steps.release.outputs.skip != 'true'
+        env:
+          SDK: ${{ steps.dotnet.outputs.dotnet-version }}
+        run: |
+          # The runner image has newer SDKs, and with no global.json above the
+          # working directory dotnet takes the newest. This one stays out of
+          # the commit (only content/ and .suave-version are added).
+          printf '{ "sdk": { "version": "%s", "rollForward": "disable" } }\n' "$SDK" > global.json
+          echo "Building with SDK $(dotnet --version)"
 
       - name: Generate
         if: steps.release.outputs.skip != 'true'

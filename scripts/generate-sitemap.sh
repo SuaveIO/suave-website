@@ -20,7 +20,7 @@ TODAY="$(date -u +%Y-%m-%d)"
       */index.html) path="${rel%index.html}" ;;
       *) path="$rel" ;;
     esac
-    date="$(git -C "$ROOT" log -1 --format=%cs --follow --diff-filter=AM -- "content/$rel" 2>/dev/null || true)"
+    date="$(git -C "$ROOT" log -1 --format=%cd --date=short --follow --diff-filter=AM -- "content/$rel" 2>/dev/null || true)"
     [[ -n "$date" ]] || date="$TODAY"
     printf '  <url><loc>https://suave.io/%s</loc><lastmod>%s</lastmod></url>\n' "$path" "$date"
   done

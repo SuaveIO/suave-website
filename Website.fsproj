@@ -10,7 +10,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Suave" Version="4.5.1" />
+    <PackageReference Include="Suave" Version="4.5.2" />
   </ItemGroup>
 
 </Project>

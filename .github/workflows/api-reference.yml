@@ -2,8 +2,8 @@
 #
 # - Every 6 hours, by hand, or on a `suave-release` repository_dispatch: if
 #   Suave's latest release (or the tag asked for) is not the one in
-#   .suave-version, regenerate the reference from it and open a pull request.
-#   Merging it deploys the site.
+#   .suave-version, regenerate the reference from it, move Website.fsproj to
+#   that Suave, and open a pull request. Merging it deploys the site.
 # - On pull requests that touch the generator: regenerate at the version in
 #   .suave-version and fail if the committed reference differs.
 name: API reference
@@ -88,7 +88,8 @@ jobs:
         run: |
           # The runner image has newer SDKs, and with no global.json above the
           # working directory dotnet takes the newest. This one stays out of
-          # the commit (only content/ and .suave-version are added).
+          # the commit (only content/, .suave-version and Website.fsproj are
+          # added).
           printf '{ "sdk": { "version": "%s", "rollForward": "disable" } }\n' "$SDK" > global.json
           echo "Building with SDK $(dotnet --version)"
 
@@ -97,6 +98,17 @@ jobs:
         run: |
           scripts/generate-api-docs.sh tmp/suave-src
           echo "${{ steps.release.outputs.tag }}" > .suave-version
+
+      - name: Move the site to that Suave
+        if: github.event_name != 'pull_request' && steps.release.outputs.skip != 'true'
+        env:
+          TAG: ${{ steps.release.outputs.tag }}
+        run: |
+          version="${TAG#v}"
+          sed -i -E "s|(<PackageReference Include=\"Suave\" Version=\")[^\"]*|\1$version|" Website.fsproj
+          if ! grep -qF "<PackageReference Include=\"Suave\" Version=\"$version\"" Website.fsproj; then
+            echo "::error::Website.fsproj has no Suave PackageReference to move to $version."; exit 1
+          fi
 
       - name: Check the committed reference
         if: github.event_name == 'pull_request'
@@ -114,16 +126,16 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ steps.release.outputs.tag }}
         run: |
-          if [ -z "$(git status --porcelain -- content .suave-version)" ]; then
+          if [ -z "$(git status --porcelain -- content .suave-version Website.fsproj)" ]; then
             echo "Nothing changed."; exit 0
           fi
           branch="api-reference/$TAG"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$branch"
-          git add content .suave-version
+          git add content .suave-version Website.fsproj
           git commit -q -m "API reference for Suave $TAG"
           git push -f origin "$branch"
           gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$branch" \
             --title "API reference for Suave $TAG" \
-            --body "Regenerated with \`scripts/generate-api-docs.sh\` from [Suave $TAG](https://github.com/SuaveIO/suave/releases/tag/$TAG). Merging it deploys the site; Suave apps gives this pull request a preview address to check first."
+            --body "Regenerated with \`scripts/generate-api-docs.sh\` from [Suave $TAG](https://github.com/SuaveIO/suave/releases/tag/$TAG), and \`Website.fsproj\` moved to that Suave. Merging it deploys the site; Suave apps gives this pull request a preview address to check first."
